@@ -1,5 +1,6 @@
 # 🕌 Mosque Management System (Finance Tracker)
 
+[![Website](https://img.shields.io/badge/Website-salmanasmat.com-2563eb?style=flat)](https://www.salmanasmat.com/projects/mosque-management/)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)](https://github.com/salmanasmat/mosque-management)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
@@ -8,6 +9,8 @@
 [![Maintenance](https://img.shields.io/badge/Maintained-Yes-green.svg)](https://github.com/salmanasmat/mosque-management/commits/)
 
 A premium, offline-first desktop application designed for mosques to manage donations, expenses, and employee payroll with multi-language support (English & Urdu) and advanced security features.
+
+> 🌐 Visit the official [Mosque Management System website](https://www.salmanasmat.com/projects/mosque-management/) for a feature overview, English & Urdu screenshots, installation guide, and FAQ.
 
 ![Banner](https://raw.githubusercontent.com/salmanasmat/mosque-management/main/Screenshots/1.png)
 
@@ -30,6 +33,9 @@ A premium, offline-first desktop application designed for mosques to manage dona
 
 
 ## 🚀 Getting Started
+
+### Standalone Windows Installer
+Download the ready-to-use Windows installer directly via the [official download link](https://www.salmanasmat.com/mosque/download) or from [GitHub Releases](https://github.com/salmanasmat/mosque-management/releases).
 
 ### Prerequisites
 - Python 3.8+
